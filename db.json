@@ -1,0 +1,57 @@
+{
+  "patients": [
+    {
+      "id": "bc7f3c17-a0af-4fff-b26c-fe71112de78d",
+      "name": "John Doe",
+      "age": 50,
+      "symptoms": "Severe chest pain, shortness of breath and sweating",
+      "medicalHistory": "None",
+      "createdAt": "2026-04-03T09:51:57.516Z",
+      "updatedAt": "2026-04-03T10:28:19.795Z"
+    },
+    {
+      "id": "da939d8e-5d46-4f90-80b8-0bab5777c60d",
+      "name": "sdjjbsda",
+      "age": "45",
+      "symptoms": "Severe chest pain, shortness of breath and sweating",
+      "medicalHistory": "dggkdsn",
+      "createdAt": "2026-04-03T09:53:05.696Z"
+    },
+    {
+      "id": "a28e9d15-d2d7-4fa0-9641-081332ca682e",
+      "name": "Sarah Connor",
+      "age": 38,
+      "symptoms": "Severe persistent headache, blurred vision, nausea, and neck stiffness for 3 days",
+      "medicalHistory": "Hypertension",
+      "createdAt": "2026-04-03T10:15:06.960Z"
+    }
+  ],
+  "appointments": [
+    {
+      "id": "0d88b7f5-2958-48ab-acae-8882757671df",
+      "patientId": "bc7f3c17-a0af-4fff-b26c-fe71112de78d",
+      "patientName": "John Doe",
+      "date": "2026-04-04",
+      "priority": "Emergency",
+      "createdAt": "2026-04-03T09:51:57.557Z"
+    },
+    {
+      "id": "d8e19fd7-9e51-4ee9-93e3-cd467dda4a39",
+      "patientId": "da939d8e-5d46-4f90-80b8-0bab5777c60d",
+      "patientName": "sdjjbsda",
+      "date": "2026-04-04",
+      "priority": "Emergency",
+      "createdAt": "2026-04-03T09:53:05.707Z"
+    },
+    {
+      "id": "331161ec-9a2b-4652-9301-11785de12431",
+      "patientId": "a28e9d15-d2d7-4fa0-9641-081332ca682e",
+      "patientName": "Sarah Connor",
+      "date": "2026-04-04",
+      "priority": "High",
+      "status": "active",
+      "notes": "",
+      "createdAt": "2026-04-03T10:15:06.997Z"
+    }
+  ]
+}
